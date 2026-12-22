@@ -1,0 +1,2 @@
+# ClassAI
+Independent AI assistent
